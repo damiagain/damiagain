@@ -12,10 +12,9 @@ I'm an open-source full-stack developer and lifelong learner, building projects 
 
 ## Featured Projects
 
-- [LATHOM Agriculture](https://github.com/damiagain/LATHOM-ARGOALLIED) - An agriculture-focused informative website
-- [is-a.dev Subdomain Registration](https://github.com/damiagain/register-domain) - Grab a sweet-looking `.is-a.dev` subdomain
-- [Task List](https://github.com/damiagain/tasklist) - A simple task management project
-- [ThinkBoard](https://github.com/damiagain/thinkboard) - A collaborative idea and thinking space
+- [ASBIL](https://asbilonline.com/) - A full-stack project for ASBIL Online
+- [LATHOM](https://github.com/damiagain/LATHOM-ARGOALLIED) - Lathom Agriculture Informative website
+- [Next Desk](https://github.com/damiagain/next-desk) - A modern desk and workspace project
 
 ## Connect
 
