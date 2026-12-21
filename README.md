@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="DamilolaDev - Open-source contributor and lifelong learner" width="100%" />
+  <img src="assets/profile-banner.svg" alt="DamiDev - Open-source contributor and lifelong learner" width="100%" />
 </p>
 
-# Hi, I'm DamilolaDev
+# Hi, I'm DamiDev
 
 I'm an open-source contributor and lifelong learner, building projects across web development and software engineering.
 
@@ -19,6 +19,8 @@ I'm an open-source contributor and lifelong learner, building projects across we
 
 ## Connect
 
+- [LinkedIn](https://www.linkedin.com/in/damilola-akinrodoye)
+- [X](https://x.com/StackDami)
 - [Portfolio](https://dami-stack.vercel.app/)
 
 <!-- Add your avatar or a profile photo here after uploading it to GitHub. -->
