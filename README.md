@@ -1,16 +1,24 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="DamilolaDev - Open-source contributor and lifelong learner" width="100%" />
+</p>
 
-<!--
-**damiagain/damiagain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm DamilolaDev
 
-Here are some ideas to get you started:
+I'm an open-source contributor and lifelong learner, building projects across web development and software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Portfolio: https://dami-stack.vercel.app/
+- Location: Remote / Worldwide
+- Interests: open source, web development, and continuous learning
+
+## Featured Projects
+
+- [LATHOM Agriculture](https://github.com/damiagain/LATHOM-ARGOALLIED) - An agriculture-focused informative website
+- [is-a.dev Subdomain Registration](https://github.com/damiagain/register-domain) - Grab a sweet-looking `.is-a.dev` subdomain
+- [Task List](https://github.com/damiagain/tasklist) - A simple task management project
+- [ThinkBoard](https://github.com/damiagain/thinkboard) - A collaborative idea and thinking space
+
+## Connect
+
+- [Portfolio](https://dami-stack.vercel.app/)
+
+<!-- Add your avatar or a profile photo here after uploading it to GitHub. -->
