@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="DamiDev - Open-source contributor and lifelong learner" width="100%" />
+  <img src="assets/profile-banner.svg" alt="DamiDev - Open-source full-stack developer and lifelong learner" width="100%" />
 </p>
 
 # Hi, I'm DamiDev
 
-I'm an open-source contributor and lifelong learner, building projects across web development and software engineering.
+I'm an open-source full-stack developer and lifelong learner, building projects across web development and software engineering.
 
 - Portfolio: https://dami-stack.vercel.app/
 - Location: Remote / Worldwide
-- Interests: open source, web development, and continuous learning
+- Interests: open source, full-stack development, and continuous learning
 
 ## Featured Projects
 
